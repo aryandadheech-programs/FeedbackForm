@@ -1,0 +1,122 @@
+
+#root {
+	width:100%;
+}
+	
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("/bg1.jpg");
+}
+
+.page {
+  background-image: url("bg1.jpg");
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.main-container {
+  background-color: white;
+  width: 60%;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin: auto;
+}
+
+.header {
+  text-align: center;
+}
+
+.logo {
+  width: 15%;
+  height: 15%;
+}
+
+h1 {
+  color: #6b3906;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+p {
+  color: #a3570b;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+.label-col {
+  width: 30%;
+  color: #6b3906;
+  vertical-align: top;
+  padding-top: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+td {
+  padding: 5px;
+}
+
+td input[type="text"],
+td input[type="email"],
+td select {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid #5e3205;
+  border-radius: 4px;
+  height: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  color: #6b3906;
+}
+
+input[type="radio"] {
+  margin: 0 0 18px 0;
+  cursor: pointer;
+}
+
+.sub-label {
+  font-size: 12px;
+  color: #5e3205;
+  display: block;
+  margin-top: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.required {
+  color: red;
+}
+
+.signature-box {
+  height: 100px !important;
+}
+
+.submit-btn {
+  width: auto;
+  padding: 10px 20px;
+  background: #ffa500;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+.thank-msg{
+  color: green;
+  text-align: center;
+  margin-top: 20px;
+}
